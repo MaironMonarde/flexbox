@@ -58,11 +58,13 @@ body {
 
 /* BOTON NUEVO CHAT */
 .nuevoChat {
+    display: flex;
+    justify-content: center;
     padding: 25px 20px;
     background-color: #f8f8f8;
     font-weight: bold;
     border-bottom: 1px solid #eee;
-    text-align: center;
+
 }
 
 .botonNuevoChat{
